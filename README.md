@@ -2,18 +2,13 @@
 
 ## 你现在正在观看……
 
-一个 **初中生、代码写得不多但 bug 提得不少、一手写就成屎山**的萌新开发者的主页。
+一个 **初中生、代码写得不多但bug不少、一手写就成屎山**的萌新开发者的主页。
 
 如果这让你感同身受 —— 欢迎，我们是一类人 🫠
 
 ## ℹ️ 关于我
 
-- 🤔 **我是谁**：MCsmallbee，坐标 **中国 · 北京市 · 朝阳区**
-- 🎯 **主攻方向**：VibeCoding 与前端开发
-- 🛠 **技术栈**：会一点 Python、HTML、CSS、QML、Java、Kotlin（"会一点"的意思是：能读懂报错，但改不动），唯一会手写的是 iAppV3
-- ✍️ **开发方式**：代码模板 + VibeCoding
-- 🏆 **开发水平**：小白一枚。语法和结构我都懂，**但就是懒得手写大量代码，一手写就成屎山**
-- 📚 **正在努力**：把"能跑"升级为"能看"，再把"能看"升级为"能维护"
+**我是谁**：MCsmallbee，坐标 **中国 · 北京市 · 朝阳区**
 
 ## 🛠️ 技术栈
 
@@ -27,7 +22,7 @@
 [![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![iAppV3](https://img.shields.io/badge/-iAppV3-FF6B6B?style=flat-square)](http://www.i63.cn:93/iappce.htm)
 
-> ☕ **Java & Kotlin**：莫名其妙地学习中……属于「路过看到就学一下」系列，进度随缘 🎲
+> ☕ **Java & Kotlin**：莫名其妙地学习中...进度随缘
 
 ## 📫 找到我
 
@@ -42,7 +37,7 @@
         <img src="/github-metrics.svg" width="100%">
       </td>
       <td align="center" width="50%" valign="top">
-        <img src="/metrics.plugin.isocalendar.svg" width="100%"><br><br>
+        <img src="/metrics.plugin.isocalendar.svg" width="100%"><br>
         <img src="/metrics.plugin.languages.svg" width="100%">
       </td>
     </tr>
