@@ -21,9 +21,9 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="282.8984098176475" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="282.8984098176475" y="0" width="172.4776380606689" height="8" fill="#44a51c"/>
-                    <rect mask="url(#languages-bar)" x="455.37604787831646" y="0" width="4.623952121683519" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="283.84229259833893" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="283.84229259833893" y="0" width="171.5618809356361" height="8" fill="#44a51c"/>
+                    <rect mask="url(#languages-bar)" x="455.40417353397504" y="0" width="4.595826466024942" height="8" fill="#C1F12E"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,7 +35,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>61.5%</div>
+                                <div>61.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -46,7 +46,7 @@
                                 Batchfile
                             </div>
                             <small>
-                                <div>1.01%</div>
+                                <div>1%</div>
                             </small>
                         </div>
                     </section>
@@ -59,7 +59,7 @@
                                 QML
                             </div>
                             <small>
-                                <div>37.5%</div>
+                                <div>37.3%</div>
                             </small>
                         </div>
                     </section>
